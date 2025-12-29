@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OUSSAMA TV - Channels</title>
+    <style>
+        body { background: #0f0f0f; color: white; font-family: sans-serif; direction: rtl; margin: 0; }
+        .header { background: linear-gradient(to bottom, #ff0000, #b30000); padding: 20px; text-align: center; font-size: 22px; font-weight: bold; position: sticky; top: 0; }
+        .channels-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; padding: 20px; }
+        
+        .channel-card { 
+            background: #1a1a1a; 
+            border-radius: 15px; 
+            border: 1px solid #333; 
+            text-decoration: none; 
+            color: white; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            padding: 20px;
+            transition: 0.3s;
+        }
+        
+        /* أيقونة مؤقتة بلاصة التصويرة اللي ما بانتش */
+        .icon-placeholder {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .channel-card:active { transform: scale(0.95); background: #333; }
+        .back-btn { display: block; text-align: center; margin-top: 20px; color: #ff0000; text-decoration: none; font-weight: bold; padding-bottom: 30px;}
+    </style>
+</head>
+<body>
+
+    <div class="header">قائمة القنوات الرياضية</div>
+
+    <div class="channels-grid">
+        <a href="player.html" class="channel-card">
+            <div class="icon-placeholder">⚽</div>
+            <span>beIN SPORTS 1</span>
+        </a>
+
+        <a href="player.html" class="channel-card">
+            <div class="icon-placeholder">🏆</div>
+            <span>beIN SPORTS 2</span>
+        </a>
+
+        <a href="player.html" class="channel-card">
+            <div class="icon-placeholder">📺</div>
+            <span>AD SPORTS</span>
+        </a>
+
+        <a href="player.html" class="channel-card">
+            <div class="icon-placeholder">📢</div>
+            <span>SSC NEWS</span>
+        </a>
+    </div>
+
+    <a href="index.html" class="back-btn">← العودة للرئيسية</a>
+
+</body>
+</html>
+
